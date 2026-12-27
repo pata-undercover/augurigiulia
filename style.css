@@ -1,0 +1,44 @@
+body {
+  background: #c0c0c0;
+  color: #000;
+  font: 18px/1.4 "Times New Roman", Times, serif;
+  margin: 16px;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 8px 16px;
+  background: #fff;
+  border: 4px outset #ddd;
+  text-align: center;
+}
+
+h1, h2 { color: #000080; }
+
+a { color: #0000ee; }
+a:visited { color: #551a8b; }
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid #000;
+}
+
+/* 16px minimo: evita lo zoom automatico su iPhone */
+input, button { font: inherit; }
+
+marquee {
+  background: #000080;
+  color: #ffff00;
+  padding: 4px 0;
+}
+
+#messaggio { color: #c00000; min-height: 1.4em; }
+
+.contatore {
+  background: #000;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  padding: 2px 6px;
+}
